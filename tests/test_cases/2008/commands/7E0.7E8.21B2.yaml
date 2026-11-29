@@ -1,0 +1,6 @@
+command_id: 7E0.7E8.21B2
+test_cases:
+- expected_values:
+    FJ_KNOCK_ADJUST: 19.90753
+    FJ_KNOCK_FEEDBACK: -2.99907
+  response: 7E80661B20A7D07A0

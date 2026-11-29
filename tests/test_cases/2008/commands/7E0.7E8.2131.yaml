@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2131
+test_cases:
+- expected_values:
+    FJ_VALVEMATIC_CURRENT: 6.93359
+  response: 7E804613102C6
