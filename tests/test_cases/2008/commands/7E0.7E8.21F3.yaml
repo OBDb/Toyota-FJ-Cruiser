@@ -1,0 +1,9 @@
+command_id: 7E0.7E8.21F3
+test_cases:
+- expected_values:
+    FJ_FUEL_INJ_TIM: 1.408
+    FJ_INJ_WIDTH: 2.176
+  response: |-
+    7E8101361F30BFA11FF
+    7E821FFFFFFFFFFFFFF
+    7E822FFFFFFFFFFFF00

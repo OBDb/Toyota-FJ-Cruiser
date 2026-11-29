@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.210E
+test_cases:
+- expected_values:
+    FJ_SPARKADV_21: 15
+  response: 7E803610E9E

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.210F
+test_cases:
+- expected_values:
+    FJ_IAT_21: 45
+  response: 7E803610F55

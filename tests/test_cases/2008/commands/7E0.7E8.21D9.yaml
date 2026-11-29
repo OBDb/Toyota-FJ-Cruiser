@@ -1,0 +1,10 @@
+command_id: 7E0.7E8.21D9
+test_cases:
+- expected_values:
+    FJ_ATF_T_V_14: -27
+    FJ_ATF_T_V_21: -40
+    FJ_ATF_T_V_5: 86.25
+    FJ_ATF_T_V_8: 88.125
+  response: |-
+    7E8100A61D90D000000
+    7E8217E408020000000
